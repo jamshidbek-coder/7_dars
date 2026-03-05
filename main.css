@@ -1,0 +1,100 @@
+body {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #f8c8d3;
+  font-family: sans-serif;
+}
+
+.container {
+  display: flex;
+  gap: 25px;
+}
+
+.icon-box {
+  position: relative;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.icon-circle {
+  width: 60px;
+  height: 60px;
+  background-color: #fff;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.3);
+  transition: 0.3s;
+}
+
+.icon-circle img {
+  width: 25px;
+  height: 25px;
+}
+
+.tooltip {
+  position: absolute;
+  top: -70px;
+  padding: 10px 15px;
+  border-radius: 10px;
+  color: #fff;
+  font-size: 16px;
+  font-weight: bold;
+  opacity: 0;
+  visibility: hidden;
+  transition: 0.3s;
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+}
+
+.icon-box:hover .tooltip {
+  opacity: 1;
+  visibility: visible;
+  top: -60px;
+}
+
+.facebook:hover .icon-circle {
+  background-color: #ffff00;
+}
+.facebook .tooltip {
+  background-color: #0000ff;
+  color: #000;
+}
+
+.twitter:hover .icon-circle {
+  background-color: #4b1b3b;
+}
+.twitter .tooltip {
+  background-color: #87cefa;
+  color: #ff0000;
+}
+
+.github:hover .icon-circle {
+  background-color: #f0ad4e;
+}
+.github .tooltip {
+  background-color: #ee82ee;
+  color: #ffff00;
+}
+
+.instagram:hover .icon-circle {
+  background-color: #e6a782;
+}
+.instagram .tooltip {
+  background-color: #b23a00;
+  color: #333;
+}
+
+.youtube:hover .icon-circle {
+  background-color: #0000ff;
+}
+.youtube .tooltip {
+  background-color: #ff0000;
+  color: #fff;
+}
